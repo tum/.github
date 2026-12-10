@@ -73,6 +73,10 @@ Interested in student projects like the TUM Campus App?\
     <td><a href="https://github.com/tum-esm">Environmental Sensing and Modeling</a></td>
   </tr>
   <tr>
+    <td><img src="https://github.com/TUM-FRM-II.png?size=256" alt="FRM II" width="40"/></td>
+    <td><a href="https://github.com/TUM-FRM-II">FRM II</a></td>
+  </tr>
+  <tr>
     <td><img src="https://github.com/iwb.png?size=256" alt="Institute for Machine Tools and Industrial Management" width="40"/></td>
     <td><a href="https://github.com/iwb">Machine Tools and Industrial Management</a></td>
   </tr>
